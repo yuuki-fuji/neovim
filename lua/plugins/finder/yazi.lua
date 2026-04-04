@@ -3,6 +3,9 @@ return {
 	"mikavilpas/yazi.nvim",
 	version = "*",
 	cmd = { "Yazi", "Yazi cwd", "Yazi toggle" },
+	keys = {
+		{ "<leader>y", "<cmd>Yazi<CR>", desc = "Open Yazi" },
+	},
 	dependencies = {
 		{ "nvim-lua/plenary.nvim", lazy = true },
 	},

@@ -18,4 +18,12 @@ return {
 		},
 		show_help = false,
 	},
+	config = function(_, opts)
+		local wk = require("which-key")
+		wk.setup(opts)
+		wk.add({
+			{ "<leader>a", group = "Select All" },
+			{ "<leader>p", group = "Path" },
+		})
+	end,
 }

@@ -12,6 +12,7 @@ return {
 			json = { "prettier" },
 			jsonc = { "prettier" },
 			python = { "black" },
+			go = { "goimports", "gofmt" },
 			c = { "clang-format" },
 			cpp = { "clang-format" },
 		},

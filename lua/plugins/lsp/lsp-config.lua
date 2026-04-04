@@ -19,6 +19,7 @@ return {
 				"html",
 				"lua_ls",
 				"solargraph",
+				"gopls",
 				"efm",
 				"clangd",
 				"black",
@@ -71,6 +72,9 @@ return {
 			-- ===== Ruby =====
 			vim.lsp.config("solargraph", { capabilities = capabilities })
 
+			-- ===== Go =====
+			vim.lsp.config("gopls", { capabilities = capabilities })
+
 			-- ts_ls は typescript-tools.nvim が担当するため除外
 
 			-- ===== Nix (mason 非対応のため手動管理) =====
@@ -97,6 +101,7 @@ return {
 				"html",
 				"lua_ls",
 				"solargraph",
+				"gopls",
 				"efm",
 				"clangd",
 				"nixd",

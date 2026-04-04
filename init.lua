@@ -55,9 +55,26 @@ local map = vim.keymap.set
 -- ---------------------------------------------------------
 -- UI / Toggle
 -- ---------------------------------------------------------
-map("n", "<leader>t", ":ToggleTerm<CR>", { desc = "Toggle terminal" })
+map("n", "<leader>t", ":ToggleTerm direction=float<CR>", { desc = "Toggle floating terminal" })
+map("n", "<leader>j", ":ToggleTerm direction=horizontal size=15<CR>", { desc = "Toggle bottom terminal" })
 map("n", "<leader>c", ":Oil $HOME/dotfiles<CR>", { desc = "Open dotfiles in Oil" })
 map("n", "<leader>so", ":AerialToggle!<CR>")
+
+-- ---------------------------------------------------------
+-- Select All / Copy Path
+-- ---------------------------------------------------------
+map("n", "<leader>aa", "ggVG", { desc = "Select all" })
+map("n", "<leader>ay", "ggVGy", { desc = "Copy all" })
+map("n", "<leader>ad", "ggVGd", { desc = "Delete all" })
+map("n", "<leader>pa", function()
+	vim.fn.setreg("+", vim.fn.expand("%:p"))
+end, { desc = "Copy absolute path" })
+map("n", "<leader>pr", function()
+	vim.fn.setreg("+", vim.fn.expand("%"))
+end, { desc = "Copy relative path" })
+map("n", "<leader>pn", function()
+	vim.fn.setreg("+", vim.fn.expand("%:t"))
+end, { desc = "Copy filename" })
 map("n", "<F2>", function()
 	require("snacks").zen.toggle()
 end, { desc = "Toggle Zen Mode" })

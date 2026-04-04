@@ -3,7 +3,7 @@ vim.opt.tabstop = 2
 vim.opt.softtabstop = 2
 vim.opt.shiftwidth = 2
 vim.g.mapleader = " "
-vim.g.background = "light"
+vim.o.background = "light"
 
 vim.opt.swapfile = false
 
